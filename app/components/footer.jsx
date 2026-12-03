@@ -1,7 +1,6 @@
-// @flow strict
 import Link from "next/link";
-import { CgGitFork } from "react-icons/cg";
-import { IoStar } from "react-icons/io5";
+import { BsGithub, BsLinkedin } from "react-icons/bs";
+import { personalData } from "@/utils/data/personal-data";
 
 function Footer() {
   return (
@@ -10,25 +9,19 @@ function Footer() {
         <div className="flex justify-center -z-40">
           <div className="absolute top-0 h-[1px] w-1/2  bg-gradient-to-r from-transparent via-violet-500 to-transparent"></div>
         </div>
-        <div className="flex flex-col md:flex-row items-center justify-between">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm">
-            © Developer Portfolio by{" "}
-            <Link
-              target="_blank"
-              href="https://www.linkedin.com/in/beno-dias-5b5a45211/"
-              className="text-[#16f2b3]"
-            >
-              Beno Lopes Dias
+            © {new Date().getFullYear()}{" "}
+            <Link target="_blank" href={personalData.linkedIn} className="text-[#16f2b3]">
+              {personalData.name}
             </Link>
           </p>
           <div className="flex items-center gap-5">
-            <Link
-              target="_blank"
-              href="https://github.com/beno1234"
-              className="flex items-center gap-2 uppercase hover:text-[#16f2b3]"
-            >
-              <IoStar />
-              <span>Star</span>
+            <Link target="_blank" href={personalData.github} aria-label="GitHub" className="hover:text-[#16f2b3]">
+              <BsGithub size={20} />
+            </Link>
+            <Link target="_blank" href={personalData.linkedIn} aria-label="LinkedIn" className="hover:text-[#16f2b3]">
+              <BsLinkedin size={20} />
             </Link>
           </div>
         </div>

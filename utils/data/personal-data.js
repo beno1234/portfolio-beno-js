@@ -1,20 +1,19 @@
 export const personalData = {
-  name: "Beno Dias",
+  name: "Beno Lopes Dias",
   profile: "/beno.png",
-  designation: "Software Developer",
-  description:
-    "Me chamo Beno Lopes Dias, sou desenvolvedor de software full-stack com perfil autodidata e apaixonado por tecnologia. Tenho experiência com JavaScript, TypeScript, React, Node.js e MySQL, além de já ter trabalhado com APIs, automações e interfaces modernas com Tailwind. Gosto de resolver problemas de forma prática e estou sempre buscando aprender e evoluir. Embora tenha forte atuação no desenvolvimento web, estou aberto a oportunidades em outras áreas da tecnologia que estejam alinhadas com meu perfil e interesses.",
+  designation: {
+    pt: "Analista de Sistemas e Desenvolvedor de Software",
+    en: "Systems Analyst and Software Developer",
+  },
+  description: {
+    pt: "Sou analista de sistemas com base sólida em desenvolvimento de software. Hoje, na LG Informática, analiso e resolvo chamados de clientes de uma plataforma de RH e folha de pagamento, investigando dados todos os dias com SQL e MongoDB. Antes disso, desenvolvi aplicações com Node.js, React e SQL Server no Brasil e na Nova Zelândia, onde morei por um ano e trabalhei remotamente. Gosto de entender o problema a fundo, explicar a solução com clareza e entregar no prazo.",
+    en: "I'm a systems analyst with a solid software development background. At LG Informática I analyze and resolve customer tickets on an HR and payroll platform, investigating data every day with SQL and MongoDB. Before that, I built applications with Node.js, React and SQL Server in Brazil and in New Zealand, where I lived for a year and worked remotely. I like getting to the root of a problem, explaining the fix clearly and delivering on time.",
+  },
   email: "benolopesdias@gmail.com",
-  phone: "+5511910968937",
-  address: "São Paulo - Brazil",
+  phone: "+55 11 91096-8937",
+  address: { pt: "São Paulo, Brasil", en: "São Paulo, Brazil" },
   github: "https://github.com/beno1234",
-  facebook: "https://www.facebook.com/beno.l.dias/",
   linkedIn: "https://www.linkedin.com/in/beno-dias-5b5a45211/",
-  twitter: "https://twitter.com/said7388",
-  stackOverflow: "https://stackoverflow.com/users/16840768/abu-said",
-  leetcode: "https://leetcode.com/said3812/",
-  devUsername: "said7388",
-  //resume
-  resume:
-    "https://drive.google.com/file/d/1NIla5S2-kFtF-ek9wSMrhinpTn5Yb_JZ/view?usp=drive_link",
+  // código do bloco "const coder" do topo
+  codeSkills: ["SQL", "MongoDB", "Node.js", "React", "Next.js", "TypeScript", "Python", "PHP", "Java", "Azure DevOps", "AWS S3"],
 };

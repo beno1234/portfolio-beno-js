@@ -1,4 +1,6 @@
-// @flow strict
+"use client";
+
+import { useLang } from "@/app/components/helper/lang-context";
 import { educations } from "@/utils/data/educations";
 import Image from "next/image";
 import { BsPersonWorkspace } from "react-icons/bs";
@@ -7,6 +9,7 @@ import AnimationLottie from "../../helper/animation-lottie";
 import GlowCard from "../../helper/glow-card";
 
 function Education() {
+  const { lang, t } = useLang();
   return (
     <div
       id="education"
@@ -14,7 +17,7 @@ function Education() {
     >
       <Image
         src="/section.svg"
-        alt="Hero"
+        alt=""
         width={1572}
         height={795}
         className="absolute top-0 -z-10"
@@ -29,7 +32,7 @@ function Education() {
         <div className="flex  items-center">
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
           <span className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
-            Educação
+            {t.education.title}
           </span>
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
         </div>
@@ -53,14 +56,14 @@ function Education() {
                   <div className="p-3 relative text-white">
                     <Image
                       src="/blur-23.svg"
-                      alt="Hero"
+                      alt=""
                       width={1080}
                       height={200}
                       className="absolute bottom-0 opacity-80"
                     />
                     <div className="flex justify-center">
                       <p className="text-xs sm:text-sm text-[#16f2b3]">
-                        {education.duration}
+                        {education.duration[lang]}
                       </p>
                     </div>
                     <div className="flex items-center gap-x-8 px-3 py-5">
@@ -69,10 +72,10 @@ function Education() {
                       </div>
                       <div>
                         <p className="text-base sm:text-xl mb-2 font-medium uppercase">
-                          {education.title}
+                          {education.title[lang]}
                         </p>
                         <p className="text-sm sm:text-base">
-                          {education.institution}
+                          {education.institution[lang]}
                         </p>
                       </div>
                     </div>

@@ -1,7 +1,10 @@
-// @flow strict
+"use client";
+
 import Link from "next/link";
+import { LangToggle, useLang } from "./helper/lang-context";
 
 function Navbar() {
+  const { t } = useLang();
   return (
     <nav className="bg-transparent">
       <div className="flex items-center justify-between py-5">
@@ -9,6 +12,7 @@ function Navbar() {
           <Link href="/" className=" text-[#16f2b3] text-3xl font-bold">
             BENO DIAS
           </Link>
+          <LangToggle className="ml-4 md:hidden" />
         </div>
 
         <ul
@@ -21,7 +25,7 @@ function Navbar() {
               href="/#about"
             >
               <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">
-                SOBRE
+                {t.nav.about}
               </div>
             </Link>
           </li>
@@ -31,7 +35,7 @@ function Navbar() {
               href="/#experience"
             >
               <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">
-                EXPERIENCIA
+                {t.nav.experience}
               </div>
             </Link>
           </li>
@@ -41,7 +45,7 @@ function Navbar() {
               href="/#skills"
             >
               <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">
-                SKILLS
+                {t.nav.skills}
               </div>
             </Link>
           </li>
@@ -51,7 +55,7 @@ function Navbar() {
               href="/#education"
             >
               <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">
-                EDUCAÇÃO
+                {t.nav.education}
               </div>
             </Link>
           </li>
@@ -61,9 +65,12 @@ function Navbar() {
               href="/#projects"
             >
               <div className="text-sm text-white transition-colors duration-300 hover:text-pink-600">
-                PROJETOS
+                {t.nav.projects}
               </div>
             </Link>
+          </li>
+          <li className="hidden md:flex items-center pl-3">
+            <LangToggle />
           </li>
         </ul>
       </div>

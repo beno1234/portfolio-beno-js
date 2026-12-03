@@ -1,5 +1,6 @@
-// @flow strict
+"use client";
 
+import { useLang } from "@/app/components/helper/lang-context";
 import { experiences } from "@/utils/data/experience";
 import Image from "next/image";
 import { BsPersonWorkspace } from "react-icons/bs";
@@ -8,6 +9,7 @@ import AnimationLottie from "../../helper/animation-lottie";
 import GlowCard from "../../helper/glow-card";
 
 function Experience() {
+  const { lang, t } = useLang();
   return (
     <div
       id="experience"
@@ -15,7 +17,7 @@ function Experience() {
     >
       <Image
         src="/section.svg"
-        alt="Hero"
+        alt=""
         width={1572}
         height={795}
         className="absolute top-0 -z-10"
@@ -25,7 +27,7 @@ function Experience() {
         <div className="flex  items-center">
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
           <span className="bg-[#1a1443] w-fit text-white p-2 px-5 text-xl rounded-md">
-            Experiências
+            {t.experience.title}
           </span>
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
         </div>
@@ -49,14 +51,14 @@ function Experience() {
                   <div className="p-3 relative">
                     <Image
                       src="/blur-23.svg"
-                      alt="Hero"
+                      alt=""
                       width={1080}
                       height={200}
                       className="absolute bottom-0 opacity-80"
                     />
                     <div className="flex justify-center">
                       <p className="text-xs sm:text-sm text-[#16f2b3]">
-                        {experience.duration}
+                        {experience.duration[lang]}
                       </p>
                     </div>
                     <div className="flex items-center gap-x-8 px-3 py-5">
@@ -65,10 +67,13 @@ function Experience() {
                       </div>
                       <div>
                         <p className="text-base sm:text-xl mb-2 font-medium uppercase">
-                          {experience.title}
+                          {experience.title[lang]}
                         </p>
                         <p className="text-sm sm:text-base">
-                          {experience.company}
+                          {experience.company[lang]}
+                        </p>
+                        <p className="text-xs sm:text-sm text-[#d3d8e8] mt-2">
+                          {experience.summary[lang]}
                         </p>
                       </div>
                     </div>
