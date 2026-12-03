@@ -13,7 +13,7 @@ export const personalData = {
   phone: "+55 11 91096-8937",
   address: { pt: "São Paulo, Brasil", en: "São Paulo, Brazil" },
   github: "https://github.com/beno1234",
-  linkedIn: "https://www.linkedin.com/in/beno-dias-5b5a45211/",
+  linkedIn: "https://www.linkedin.com/in/beno-lopes-dias-5b5a45211/",
   // código do bloco "const coder" do topo
   codeSkills: ["SQL", "MongoDB", "Node.js", "React", "Next.js", "TypeScript", "Python", "PHP", "Java", "Azure DevOps", "AWS S3"],
 };
