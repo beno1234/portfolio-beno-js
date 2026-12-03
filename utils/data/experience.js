@@ -11,7 +11,7 @@ export const experiences = [
   },
   {
     id: 2,
-    title: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" },
+    title: { pt: "Desenvolvedor Full Stack Pleno", en: "Mid-level Full Stack Developer" },
     company: { pt: "Bmouse Productions", en: "Bmouse Productions – Brazil" },
     duration: { pt: "Jul 2022 – 2025", en: "Jul 2022 – 2025" },
     summary: {
